@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personality Test</title>
+  <link rel="stylesheet" href="./assets/css/main.css" />
+</head>
+<body>
+
+  <div class="container">
+    <div class="card">
+
+      <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <div id="questionContainer">
+        <h1 class="title">Personality Test</h1>
+
+        <div class="question-box">
+          <p class="question-count" id="questionCount"></p>
+          <h2 id="questionText"></h2>
+
+          <div class="answers" id="answersContainer"></div>
+
+          <button id="nextBtn" disabled>Next</button>
+        </div>
+      </div>
+
+      <div id="resultContainer" class="hidden">
+        <h1>Your Personality Type</h1>
+        <div class="result-card">
+          <h2 id="personalityType"></h2>
+          <p id="personalityDescription"></p>
+        </div>
+
+        <button id="restartBtn">Restart Test</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
